@@ -2,7 +2,7 @@
   "repository": "tomszhou/keval-release",
   "timeZone": "Asia/Shanghai",
   "trackingStartedAt": "2026-07-16T07:33:36.279Z",
-  "generatedAt": "2026-12-13T02:52:27.695Z",
+  "generatedAt": "2026-12-13T17:39:34.584Z",
   "totalDownloads": 14,
   "assets": [
     {
@@ -813,6 +813,11 @@
     },
     {
       "date": "2026-12-13",
+      "downloads": 0,
+      "totalDownloads": 14
+    },
+    {
+      "date": "2026-12-14",
       "downloads": 0,
       "totalDownloads": 14
     }
